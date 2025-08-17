@@ -1,0 +1,8 @@
+[package]
+name = "videojuegos"
+edition = "2024.beta"
+
+[dependencies]
+
+[addresses]
+videojuegos = "0x0"
